@@ -1,0 +1,128 @@
+[
+  {
+    "id": "event_1",
+    "timestamp": "2025-11-20T17:12:49.728888",
+    "customer_name": "Jess",
+    "company": "TechCorp",
+    "event_type": "preference_change",
+    "details": {
+      "previous_preference": "New Balance 990",
+      "new_preference": "Nike Air Max",
+      "size": 38,
+      "reason": "Style preference updated"
+    }
+  },
+  {
+    "id": "event_2",
+    "timestamp": "2025-11-21T18:12:49.728888",
+    "customer_name": "Mike",
+    "company": "DataInc",
+    "event_type": "meeting",
+    "details": {
+      "duration_minutes": 31,
+      "topics": [
+        "Product demo",
+        "Pricing discussion"
+      ],
+      "outcome": "Follow-up needed"
+    }
+  },
+  {
+    "id": "event_3",
+    "timestamp": "2025-11-22T19:12:49.728888",
+    "customer_name": "Sarah",
+    "company": "CloudSys",
+    "event_type": "purchase",
+    "details": {
+      "product": "Puma RS-X",
+      "quantity": 3,
+      "size": 40,
+      "amount": 102
+    }
+  },
+  {
+    "id": "event_4",
+    "timestamp": "2025-11-23T20:12:49.728888",
+    "customer_name": "Tom",
+    "company": "AILabs",
+    "event_type": "inquiry",
+    "details": {
+      "question": "Inquiry about Reebok Classic",
+      "response_time_hours": 5
+    }
+  },
+  {
+    "id": "event_5",
+    "timestamp": "2025-11-24T21:12:49.728888",
+    "customer_name": "Emma",
+    "company": "DevOps Co",
+    "event_type": "follow_up",
+    "details": {
+      "action": "Email sent",
+      "response_received": true
+    }
+  },
+  {
+    "id": "event_6",
+    "timestamp": "2025-11-25T22:12:49.728888",
+    "customer_name": "Jess",
+    "company": "TechCorp",
+    "event_type": "preference_change",
+    "details": {
+      "previous_preference": "New Balance 990",
+      "new_preference": "Nike Air Max",
+      "size": 43,
+      "reason": "Style preference updated"
+    }
+  },
+  {
+    "id": "event_7",
+    "timestamp": "2025-11-26T23:12:49.728888",
+    "customer_name": "Mike",
+    "company": "DataInc",
+    "event_type": "meeting",
+    "details": {
+      "duration_minutes": 36,
+      "topics": [
+        "Product demo",
+        "Pricing discussion"
+      ],
+      "outcome": "Positive"
+    }
+  },
+  {
+    "id": "event_8",
+    "timestamp": "2025-11-28T00:12:49.728888",
+    "customer_name": "Sarah",
+    "company": "CloudSys",
+    "event_type": "purchase",
+    "details": {
+      "product": "Puma RS-X",
+      "quantity": 3,
+      "size": 38,
+      "amount": 107
+    }
+  },
+  {
+    "id": "event_9",
+    "timestamp": "2025-11-29T01:12:49.728888",
+    "customer_name": "Tom",
+    "company": "AILabs",
+    "event_type": "inquiry",
+    "details": {
+      "question": "Inquiry about Reebok Classic",
+      "response_time_hours": 10
+    }
+  },
+  {
+    "id": "event_10",
+    "timestamp": "2025-11-30T02:12:49.728888",
+    "customer_name": "Emma",
+    "company": "DevOps Co",
+    "event_type": "follow_up",
+    "details": {
+      "action": "Email sent",
+      "response_received": false
+    }
+  }
+]
